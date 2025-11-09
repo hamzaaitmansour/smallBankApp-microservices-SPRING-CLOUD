@@ -1,0 +1,19 @@
+
+#spring:
+##  cloud:
+##    gateway:
+##      server:
+#        webflux:
+#          routes:
+#            - id: c1
+#              uri: http://localhost:8081
+#              predicates:
+#                - Path=/customers/**
+#            - id: a1
+#              uri: http://localhost:8082
+#              predicates:
+#                - Path=/bankAccounts/**
+
+
+server:
+  port: 8888
